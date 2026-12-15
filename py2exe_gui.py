@@ -1,19 +1,3 @@
-"""
-Py2EXE Builder - a simple GUI to convert Python scripts into executables.
-
-Uses PyInstaller under the hood.
-
-Run from source:   python py2exe_gui.py
-Package this app:  pip install pyinstaller
-                   pyinstaller --onefile --windowed --name Py2EXE_Builder py2exe_gui.py
-
-Notes:
-- PyInstaller builds for the OS you run it on. For a Windows .exe, run on Windows.
-- When this app is itself packaged as an .exe, it cannot use its own
-  interpreter to run PyInstaller, so it uses a Python installed on the
-  machine (auto-detected, or pick one with the "Python interpreter" field).
-"""
-
 import multiprocessing
 import os
 import queue
